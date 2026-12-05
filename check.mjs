@@ -1,9 +1,12 @@
 // Checks tips.json with the site's own rules (worker/tip.js in the site checkout), so a tip that the
 // site would drop never gets pushed. Usage: node check.mjs [path to worker/tip.js]
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 
-const site = process.argv[2] || 'C:/Users/marco/Documents/Codex/2026-11-28/w/work/recovered-presets-restart/.sites-checkout/worker/tip.js';
+// The site checkout's copy once the banner is merged there, else the branch it was built on.
+const work = 'C:/Users/marco/Documents/Codex/2026-11-28/w/work/recovered-presets-restart';
+const site = process.argv[2] || [`${work}/.sites-checkout/worker/tip.js`, `${work}/tip-20261205/worker/tip.js`].find(path => existsSync(path));
+if (!site) throw new Error('worker/tip.js not found; pass its path');
 const { parseTips, currentTip } = await import(pathToFileURL(site).href);
 const data = JSON.parse(readFileSync(new URL('./tips.json', import.meta.url), 'utf8'));
 const kept = parseTips(data);
