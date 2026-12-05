@@ -1,27 +1,3 @@
 {
-  "tips": [
-    {
-      "id": "2026-12-05-cycle-weather",
-      "start": "2026-12-05T07:00:00Z",
-      "title": {
-        "en": "Change the weather with a cheat",
-        "de": "Wetter per Cheat ändern",
-        "es": "Cambia el clima con un truco"
-      },
-      "text": {
-        "en": "Finish the story to unlock it, then open your phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox) and press Down, Right, Up, Down, Right, Up, Right. Each go changes the weather.",
-        "de": "Nach der Story freigeschaltet: Handy öffnen (Steuerkreuz oben), L1 + R1 halten (LB + RB auf Xbox) und Unten, Rechts, Oben, Unten, Rechts, Oben, Rechts drücken. Jede Eingabe ändert das Wetter.",
-        "es": "Se desbloquea al acabar la historia. Abre el móvil (cruceta arriba), mantén L1 + R1 (LB + RB en Xbox) y pulsa abajo, derecha, arriba, abajo, derecha, arriba, derecha. Cada vez cambia el clima."
-      },
-      "source": {
-        "label": "@jesse_gamer90 (X)",
-        "url": "https://x.com/jesse_gamer90/status/2129002764864745526"
-      },
-      "found": [
-        "https://x.com/jesse_gamer90/status/2129002764864745526",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/",
-        "https://timesaver.gg/tools/gta-6/cheats/cycle-weather"
-      ]
-    }
-  ]
+  "tips": []
 }
